@@ -1,0 +1,25 @@
+{
+  "name": "opencode-api-proxy-manager",
+  "version": "1.0.0",
+  "description": "OpenCode plugin for profile-based proxy management with rule routing and local proxy server",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "index.js"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.14.0",
+    "@opencode-ai/sdk": "^1.14.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
